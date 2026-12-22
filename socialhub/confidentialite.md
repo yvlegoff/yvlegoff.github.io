@@ -26,7 +26,7 @@ La base se trouve dans `~/Library/Application Support/fr.socialhub.desktop/`. Di
 - `drive.readonly` : parcourir vos dossiers Drive et lire les vidéos que vous choisissez. Diffyo ne modifie, ne supprime et ne partage aucun fichier Drive.
 - `youtube.readonly` : identifier votre chaîne, suivre vos vidéos et lire leurs statistiques.
 - `youtube.upload` : envoyer les vidéos et miniatures que vous validez.
-- `youtube.force-ssl`, seulement si vous autorisez les commentaires : lire les commentaires de vos vidéos et publier ceux que vous validez.
+- `youtube.force-ssl`, demandé à la connexion et que vous pouvez laisser décoché : lire les commentaires de vos vidéos et publier ceux que vous validez.
 
 **Meta**
 - `pages_show_list`, `pages_read_engagement`, `pages_manage_posts` : lister vos Pages Facebook et y publier les vidéos que vous validez.
