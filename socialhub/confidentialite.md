@@ -15,7 +15,7 @@ Diffyo est une application macOS qui publie vos vidéos Google Drive sur YouTube
 | Références des vidéos choisies dans Drive ou sur votre Mac (identifiant, nom, taille, miniature) | Préparer vos publications | Base SQLite sur votre Mac |
 | Titres, descriptions, légendes, dates de programmation et résultats des envois | Publier, programmer et suivre les envois | Base SQLite sur votre Mac |
 | Statistiques de vos comptes (abonnés, vues, interactions) | Afficher l’accueil et l’onglet Statistiques | Relevés quotidiens gardés 90 jours sur votre Mac, chiffres détaillés réutilisés pendant six heures |
-| Commentaires reçus sous vos vidéos (nom de l’auteur, texte, date) et vos réponses | Les afficher et vous permettre d’y répondre | Base SQLite sur votre Mac |
+| Commentaires reçus sous vos vidéos (nom de l’auteur, texte, date) et vos réponses | Les afficher, vous permettre d’y répondre, et de publier ou refuser ceux que YouTube garde cachés | Base SQLite sur votre Mac |
 | Fichier vidéo | L’envoyer à la plateforme choisie | Copie temporaire sur votre Mac, ou sur votre serveur d’envoi si vous en utilisez un, supprimée après l’envoi |
 
 La base se trouve dans `~/Library/Application Support/fr.socialhub.desktop/`. Diffyo ne contient ni publicité, ni mesure d’audience, ni outil de suivi.
@@ -55,7 +55,7 @@ Pour publier sur TikTok, Diffyo met la vidéo à disposition par un lien tempora
 
 ## Serveur d’envoi
 
-Le serveur d’envoi est facultatif et désactivé par défaut. C’est une machine que vous installez et contrôlez vous-même, pour publier quand votre Mac est éteint. Si vous l’activez, Diffyo lui transmet les vidéos Instagram et TikTok programmées, leurs textes, les commentaires programmés et les accès nécessaires. Le serveur chiffre ces accès et les supprime à la fin de l’envoi. L’éditeur n’a pas accès à votre serveur.
+Le serveur d’envoi est facultatif et désactivé par défaut. C’est une machine que vous installez et contrôlez vous-même, pour publier quand votre Mac est éteint. Si vous l’activez, Diffyo lui transmet les vidéos Instagram et TikTok programmées, leurs textes, les commentaires programmés et les accès nécessaires. Le serveur chiffre ces accès et les supprime à la fin de l’envoi. S’il a dû renouveler un accès TikTok, il en garde une copie chiffrée jusqu’à ce que votre Mac l’ait reprise, pendant 30 jours au maximum. L’éditeur n’a pas accès à votre serveur.
 
 ## Assistant IA
 
